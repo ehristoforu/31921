@@ -1,0 +1,33 @@
+[submodule "external/vless-client"]
+	path = external/vless-client
+	url = https://github.com/spkprsnts/vless-client.git
+[submodule "external/turnable"]
+	path = external/turnable
+	url = https://github.com/TheAirBlow/Turnable.git
+[submodule "external/hev-socks5-tunnel"]
+	path = external/hev-socks5-tunnel
+	url = https://github.com/spkprsnts/hev-socks5-tunnel.git
+[submodule "external/olcrtc"]
+	path = external/olcrtc
+	url = https://github.com/openlibrecommunity/olcrtc
+[submodule "external/webdav-tunnel"]
+	path = external/webdav-tunnel
+	url = https://github.com/spkprsnts/webdav-tunnel
+[submodule "external/free-turn-proxy"]
+	path = external/free-turn-proxy
+	url = https://github.com/hackdiaz-dev/free-turn-proxy
+[submodule "external/proxy-turn-vk-android"]
+	path = external/proxy-turn-vk-android
+	url = https://github.com/SpaceNeuroX/proxy-turn-vk-android.git
+[submodule "external/openflux"]
+	path = external/openflux
+	url = https://github.com/p1neappleXpress/OpenFlux.git
+[submodule "external/csqtt"]
+	path = external/csqtt
+	url = https://github.com/Afteroid/csqttr.git
+[submodule "external/socks2tun"]
+	path = external/socks2tun
+	url = https://github.com/spkprsnts/socks2tun.git
+[submodule "external/byedpi"]
+	path = external/byedpi
+	url = https://github.com/hufrea/byedpi.git

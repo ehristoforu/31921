@@ -34,7 +34,7 @@ class TransportCatalogTest {
     @Test
     fun every_core_points_to_local_source() {
         TransportCatalog.all.forEach {
-            assertTrue(it.source.startsWith("examples/"))
+            assertTrue(it.source.startsWith("vendor/"))
         }
     }
 }

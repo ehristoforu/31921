@@ -1,0 +1,950 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Main Screen (Home) -->
+    <string name="app_settings_title">Settings</string>
+    <string name="turn_proxy_title" translatable="false">WireTurn</string>
+    <string name="info_desc">Info</string>
+    <string name="core_active">Tunnel active</string>
+    <string name="core_press_to_start">Tap to start</string>
+    <string name="core_stop">Stop</string>
+    <string name="core_active_stop">Tunnel active — tap to stop</string>
+    <string name="core_error_restart">Error — tap to restart</string>
+    <string name="core_captcha_required">Captcha required</string>
+    <string name="captcha_title">VK Check</string>
+    <string name="captcha_desc">Complete the check to continue</string>
+    <string name="start_core">Start tunnel</string>
+    <string name="xray_config_invalid">Invalid config</string>
+    <string name="repo_links">Repository links</string>
+
+    <string name="idle">Stopped</string>
+    <string name="starting">Starting…</string>
+    <string name="stopping">Stopping…</string>
+    <string name="core_restarting">Restarting…</string>
+    <string name="core_failed">Failed to start</string>
+    <string name="running">Running</string>
+    <string name="connecting">Connecting…</string>
+    <string name="status_waiting_for_network">Waiting for network…</string>
+
+    <!-- Permissions -->
+    <string name="permissions_title">Permissions</string>
+    <string name="permissions_desc">For stable operation</string>
+    <string name="permission_notifications">Notifications</string>
+    <string name="permission_battery">Battery</string>
+    <!-- Component and Core Names -->
+    <string name="android_client">Android client</string>
+    <string name="android_client_original">Android client (original)</string>
+    <string name="turnable_core">Tunnel core (Turnable)</string>
+    <string name="olcrtc_core">Tunnel core (olcRTC)</string>
+    <string name="webdav_core">Tunnel core (WebDAV)</string>
+    <string name="freeturn_core">Tunnel core (FreeTurn)</string>
+    <string name="qwdtt_core">Tunnel core (qWDTT)</string>
+    <string name="openflux_core">Tunnel core (OpenFlux)</string>
+    <string name="csqtt_core">Tunnel core (CSQTT)</string>
+    <string name="socks2tun" translatable="false">socks2tun</string>
+    <string name="xray_core_name" translatable="false">vless-client</string>
+    <string name="xray_core_original" translatable="false">Xray-core</string>
+    <string name="hev_socks5_tunnel" translatable="false">hev-socks5-tunnel</string>
+    <!-- Buttons and Common Actions -->
+    <string name="btn_open">Open</string>
+    <string name="btn_close">Close</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_next">Next</string>
+    <string name="btn_proceed">Proceed</string>
+    <string name="reset_settings">Reset settings</string>
+    <string name="reset">Reset</string>
+    <string name="reset_all_settings_title">Reset all settings?</string>
+    <string name="reset_all_settings_desc">All profiles, history, and settings will be completely deleted. The app will restart.</string>
+    <string name="cancel">Cancel</string>
+    <!-- VPN Mode (VpnService) -->
+    <string name="vpn_mode">VPN Mode</string>
+    <string name="vpn_apps_exceptions">Without VPN</string>
+    <string name="vpn_apps_hint">App routing</string>
+    <string name="vpn_apps_inclusions">Via VPN</string>
+    <string name="search_apps">Search apps</string>
+    <string name="no_apps_found">No apps found</string>
+    <string name="hide_system_apps">Hide system apps</string>
+    <string name="bypass_mode">Routing mode</string>
+    <string name="vpn_mode_bypass_desc">Selected apps will work WITHOUT VPN</string>
+    <string name="vpn_mode_include_desc">ONLY selected apps will use VPN</string>
+    <string name="filtering_enabled">Use routing</string>
+    <string name="group_apps_by_letter">Group by letter</string>
+    <string name="clear_list">Deselect all apps</string>
+    <string name="copy_list">Copy list</string>
+    <string name="list_copied">List copied</string>
+    <string name="import_from_clipboard">Import from clipboard</string>
+    <string name="apps_imported_count">Added apps: %1$d</string>
+    <string name="no_apps_imported">No packages found to exclude</string>
+    <string name="vpn_start">On VPN</string>
+    <string name="vpn_stop">Off VPN</string>
+    <string name="vpn_status_xray_needed">Enable Xray</string>
+
+    <string name="import_file">From file</string>
+    <string name="import_clipboard">From clipboard</string>
+    <string name="import_success">Configuration imported</string>
+    <string name="import_profiles_success">Profiles imported</string>
+    <string name="import_subscription_success">Subscription added</string>
+    <string name="import_error">Import error</string>
+    <string name="import_error_no_link">No valid link found in clipboard</string>
+    <string name="import_error_invalid_profile">Invalid profile format</string>
+    <string name="import_error_connection">Connection failed. Check your internet.</string>
+    <string name="import_error_server">Server returned an error: %1$d</string>
+    <string name="import_error_empty">Server returned empty response</string>
+    <string name="import_error_tls">The subscription server\'s certificate was not accepted</string>
+    <string name="import_insecure_http_title">Unencrypted subscription</string>
+    <string name="import_insecure_http_note">The link uses HTTP: the subscription\'s keys and server addresses travel unencrypted and can be intercepted or altered on the way.</string>
+    <string name="import_amneziawg_unsupported">AmneziaWG from the link is not supported, WireGuard not filled in</string>
+    <string name="profile_import_partial_failure">Imported, but %1$d of %2$d files failed</string>
+
+    <!-- wireturn:// / wt:// deep link import confirmation -->
+    <plurals name="deep_link_import_profiles_count">
+        <item quantity="one">%d profile</item>
+        <item quantity="other">%d profiles</item>
+    </plurals>
+    <string name="deep_link_import_profiles_title_with_site">Add %1$s from %2$s?</string>
+    <string name="deep_link_import_profiles_title_no_site">Add %1$s?</string>
+    <string name="deep_link_import_profiles_desc">The following will be added:\n%1$s</string>
+    <string name="deep_link_import_subscription_title">Add subscription \"%1$s\"?</string>
+    <string name="deep_link_import_subscription_desc">It will be added and kept up to date automatically.</string>
+    <string name="deep_link_import_invalid_title">Invalid link</string>
+    <string name="deep_link_import_invalid">This link doesn\'t contain a valid WireTurn profile or subscription</string>
+    <string name="btn_add">Add</string>
+
+    <string name="subscription_update_no_changes">No changes in subscription</string>
+    <string name="subscription_update_summary">Updated: +%1$d, −%2$d (%3$d total)</string>
+
+    <!-- WireGuard Setup -->
+    <string name="xray_import_config">Xray configuration import</string>
+    <string name="wg_interface" translatable="false">Interface</string>
+    <string name="wg_private_key" translatable="false">Private Key</string>
+    <string name="wg_private_key_placeholder" translatable="false">WG_PRIVATE_KEY</string>
+    <string name="wg_address" translatable="false">Address</string>
+    <string name="wg_address_placeholder" translatable="false">10.0.0.1/32</string>
+    <string name="wg_mtu" translatable="false">MTU</string>
+    <string name="wg_mtu_placeholder" translatable="false">1280</string>
+    <string name="wg_peer" translatable="false">Peer</string>
+    <string name="wg_public_key" translatable="false">Public Key</string>
+    <string name="wg_public_key_placeholder" translatable="false">WG_PUBLIC_KEY</string>
+    <string name="wg_endpoint">Endpoint (local)</string>
+    <string name="wg_persistent_keepalive" translatable="false">Persistent Keepalive</string>
+    <string name="wg_persistent_keepalive_placeholder" translatable="false">25</string>
+    <string name="wg_not_used_with_olcrtc">WireGuard is not used with olcRTC</string>
+    <string name="wg_not_used_with_webdav">WireGuard is not used with WebDAV</string>
+    <string name="wg_not_used_with_qwdtt">WireGuard is not used with qWDTT</string>
+    <string name="wg_not_used_with_openflux">WireGuard is not used with OpenFlux</string>
+    <string name="wg_not_used_with_csqtt">WireGuard is not used with CSQTT</string>
+
+    <!-- Xray Setup (SOCKS/HTTP) -->
+    <string name="xray_title" translatable="false">Xray</string>
+    <string name="xray_http" translatable="false">HTTP</string>
+    <string name="socks5" translatable="false">SOCKS5</string>
+    <string name="local_address_title">Copy address</string>
+    <string name="local_address_desc">The proxy listens on all interfaces (0.0.0.0). Pick the address other devices will connect to.</string>
+    <string name="local_address_this_device">This device</string>
+    <string name="local_address_wifi">Wi-Fi</string>
+    <string name="local_address_hotspot">Hotspot</string>
+    <string name="local_address_usb">USB tethering</string>
+    <string name="local_address_bluetooth">Bluetooth tethering</string>
+    <string name="local_address_ethernet">Ethernet</string>
+    <string name="local_address_mobile">Mobile network</string>
+    <string name="local_address_mobile_hint">Usually unreachable from outside (carrier NAT)</string>
+    <string name="local_address_other">Other network</string>
+    <string name="xray_proxy_auth">Proxy authentication</string>
+    <string name="xray_proxy_auth_desc">Protect proxy with login and password</string>
+    <string name="xray_proxy_user">Username</string>
+    <string name="proxy_user_placeholder" translatable="false">wireturn</string>
+    <string name="xray_proxy_pass">Password</string>
+    <string name="proxy_pass_placeholder" translatable="false">ultrapass</string>
+
+
+    <!-- Client Setup (Backend/Proxy) -->
+    <string name="route_title">Route</string>
+    <string name="route_add">Add Route</string>
+    <string name="route_delete">Delete Route</string>
+    <string name="route_edit">Edit Route</string>
+    <string name="route_id_label">Route ID</string>
+    <string name="route_name_label">Route Name</string>
+    <string name="route_socket_label">Socket</string>
+    <string name="route_transport_label">Transport</string>
+    <string name="user_uuid_label">User UUID</string>
+    <string name="user_uuid_desc">User authorization on the Turnable server</string>
+    <string name="call_id_label">Call ID</string>
+    <string name="call_id_desc">VK: «https://vk.com/call/join/[ID]»</string>
+    <string name="connection_type_label">Connection type</string>
+    <string name="connection_type_desc">Direct mode is highly discouraged</string>
+    <string name="encryption_label">Encryption mode</string>
+    <string name="encryption_desc">Encryption scope</string>
+    <string name="turnable_mask_label">Masking</string>
+    <string name="turnable_mask_desc">The outer DTLS/SRTP encryption is replaced by cheap masking - faster, since the traffic inside is already encrypted. If the server doesn\'t support it, the outer layer stays fully encrypted</string>
+    <string name="pub_key_label">Public key</string>
+    <string name="pub_key_desc">Key for a secure connection with the server</string>
+    <string name="peers_label">Parallel connections</string>
+    <string name="peers_desc">Higher value can improve speed</string>
+    <string name="gateway_label">Server address</string>
+    <string name="gateway_desc">IP and port of the server</string>
+    <string name="proto_label">Transport protocol</string>
+    <string name="proto_desc">Required for Relay type. SRTP is highly recommended</string>
+    <string name="kernel_turnable" translatable="false">Turnable</string>
+    <string name="kernel_olcrtc" translatable="false">olcRTC</string>
+    <string name="kernel_webdav" translatable="false">WebDAV</string>
+    <string name="kernel_freeturn" translatable="false">FreeTurn</string>
+    <string name="kernel_qwdtt" translatable="false">qWDTT</string>
+    <string name="kernel_openflux" translatable="false">OpenFlux</string>
+    <string name="kernel_csqtt" translatable="false">CSQTT</string>
+    <string name="kernel_xray" translatable="false">Xray</string>
+    <string name="xray_link_label">URI</string>
+    <string name="xray_link_desc">vless://, trojan://, hysteria2:// or hy2:// link</string>
+    <string name="openflux_platform_label">Platform</string>
+    <string name="openflux_yandex_settings_title">Yandex.Docs</string>
+    <string name="openflux_vyandex_settings_title">Volga Yandex.Docs</string>
+    <string name="openflux_oneme_settings_title">MAX</string>
+    <string name="openflux_cupsonline_settings_title">Cups.online</string>
+    <string name="openflux_avito_settings_title">Avito</string>
+    <string name="openflux_mailru_settings_title">Mail.ru Docs</string>
+    <string name="openflux_boards_settings_title">Yandex Boards</string>
+    <string name="openflux_url_label">Document URL</string>
+    <string name="openflux_url_desc">Yandex.Docs document URL shared with the exit node. Several, comma-separated, add up into one channel - the node needs the same ones</string>
+    <string name="openflux_mailru_url_desc">Mail.ru Docs public document URL shared with the exit node. Several, comma-separated, add up into one channel - the node needs the same ones</string>
+    <string name="openflux_mailru_stream_url_desc">Mail.ru Docs public document URL shared with the PHP node</string>
+    <string name="openflux_boards_url_desc">Yandex Boards board link (with ?hash=) shared with the exit node. Several, comma-separated, add up into one channel - the node needs the same ones</string>
+    <string name="openflux_telemost_settings_title">Yandex Telemost</string>
+    <string name="openflux_telemost_url_label">Conference link</string>
+    <string name="openflux_telemost_url_desc">Telemost conference link shared with the exit node. Several, comma-separated, add up into one channel - the node needs the same ones</string>
+    <string name="openflux_cups_url_label">Room list</string>
+    <string name="openflux_cups_url_desc" tools:ignore="TypographyDashes">Base64 room list printed by the exit node on startup (--transport cupsonline)</string>
+    <string name="openflux_avito_url_desc" tools:ignore="TypographyDashes">Base64 room list printed by the exit node on startup (--transport avito)</string>
+    <string name="openflux_cups_room_label">Room</string>
+    <string name="openflux_cups_room_desc">cups.online room link from the PHP node\'s page (?room=)</string>
+    <string name="openflux_stream_mode_label">Without a server</string>
+    <string name="openflux_stream_mode_desc">The exit is a PHP node on ordinary web hosting instead of a VDS. TCP on ports 80 and 443 only, no shared secret: only the apps\' own TLS protects the traffic, and the hosting sees where connections go</string>
+    <string name="openflux_max_token_label">MAX token</string>
+    <string name="openflux_max_token_desc">Your own MAX account auth token</string>
+    <string name="openflux_max_uid_label">MAX user ID</string>
+    <string name="openflux_max_uid_desc">MAX account ID of the exit node being called</string>
+    <string name="openflux_advanced_settings_title">Advanced</string>
+    <string name="openflux_encryption_settings_title">Encryption</string>
+    <string name="openflux_legacy_codec_label">Legacy codec</string>
+    <string name="openflux_legacy_codec_desc">Use the old per-packet codec instead of the default batched one - only needed if your exit-node hasn\'t been updated yet. Both ends must match.</string>
+    <string name="openflux_encryption_key_label">Shared secret</string>
+    <string name="openflux_encryption_key_desc">Optional AES-256-GCM encryption on top of the transport - both ends must use the same secret (16+ characters).</string>
+    <string name="openflux_session_context_label">Encryption context</string>
+    <string name="openflux_session_context_desc">Empty uses http://#. Older profiles keep their previous context. The value must match the node’s context</string>
+    <string name="webdav_url_label">WebDAV URL</string>
+    <string name="webdav_url_desc">URL of the WebDAV storage</string>
+    <string name="webdav_login_label">Login</string>
+    <string name="webdav_password_label">Password</string>
+    <string name="webdav_advanced_settings">Advanced Settings</string>
+    <string name="freeturn_advanced_settings">Advanced Settings</string>
+    <string name="webdav_poll_min">Poll min</string>
+    <string name="webdav_poll_max">Poll max</string>
+    <string name="webdav_poll_idle">Poll idle</string>
+    <string name="webdav_chunk_size">Chunk size</string>
+    <string name="webdav_puts">Puts</string>
+    <string name="webdav_read_min">Read min</string>
+    <string name="webdav_read_max">Read max</string>
+    <string name="webdav_coalesce">Coalesce</string>
+    <string name="webdav_timeout">Timeout</string>
+    <string name="webdav_encrypt">Encryption (AES-256-GCM)</string>
+    <string name="webdav_encrypt_desc">Must be enabled on the server side as well</string>
+    <string name="webdav_tls_chrome">Chrome TLS fingerprint</string>
+    <string name="webdav_tls_chrome_desc">Turn off if the WebDAV server rejects the connection</string>
+    <string name="webdav_dns_label">DNS server</string>
+    <string name="webdav_dns_desc">Resolves only the WebDAV backend\'s hostname - tunneled traffic is unaffected. Leave blank to use the OS resolver.</string>
+    <string name="webdav_backends_title">Additional backends</string>
+    <string name="webdav_backends_desc">New sessions rotate across all backends; one being rate-limited or unreachable doesn\'t block the others</string>
+    <string name="webdav_backend_add">Add backend</string>
+    <string name="webdav_backend_edit">Edit backend</string>
+    <string name="webdav_backend_delete">Delete backend</string>
+    <string name="webdav_backend_label_label">Label (optional)</string>
+    <string name="webdav_backend_url_label">WebDAV URL</string>
+    <string name="olcrtc_id_label">Room ID</string>
+    <string name="olcrtc_key_label">Auth Key</string>
+    <string name="olcrtc_dns_label">DNS Server</string>
+    <string name="olcrtc_dns_desc">Used to resolve the signaling provider before the tunnel is up - must stay reachable under allow-list-only restrictions. Leave blank to use the global DNS server (Connection Settings).</string>
+    <string name="olcrtc_dns_placeholder" translatable="false">77.88.8.8:53</string>
+    <string name="olcrtc_carrier_label">Carrier</string>
+    <string name="turnable_carrier_label">Carrier</string>
+    <string name="olcrtc_transport_label">Transport</string>
+    <string name="olcrtc_restart_on_connection_errors_label">Restart on errors</string>
+    <string name="olcrtc_restart_on_connection_errors_desc">Restart the connection after repeated \"remote not ready\" errors</string>
+    <string name="olcrtc_vp8_settings_title">VP8Channel Parameters</string>
+    <string name="olcrtc_sei_settings_title">SEIChannel Parameters</string>
+    <string name="olcrtc_video_settings_title">VideoChannel Parameters</string>
+    <string name="olcrtc_vp8_fps">VP8 FPS</string>
+    <string name="olcrtc_vp8_batch">VP8 Batch</string>
+    <string name="olcrtc_sei_fps">SEI FPS</string>
+    <string name="olcrtc_sei_batch">SEI Batch</string>
+    <string name="olcrtc_sei_frag">SEI Frag</string>
+    <string name="olcrtc_sei_ack_ms">SEI Ack (ms)</string>
+    <string name="olcrtc_video_codec">Video Codec</string>
+    <string name="olcrtc_video_width">Video Width</string>
+    <string name="olcrtc_video_height">Video Height</string>
+    <string name="olcrtc_video_fps">Video FPS</string>
+    <string name="olcrtc_video_qr_recovery">QR Recovery</string>
+    <string name="olcrtc_video_qr_size">QR Size</string>
+    <string name="olcrtc_video_tile_module">Tile Module</string>
+    <string name="olcrtc_video_tile_rs">Tile RS</string>
+    <string name="freeturn_links_label">Call IDs</string>
+    <string name="freeturn_links_desc">VK: «https://vk.com/call/join/[ID]». Multiple IDs can be separated by commas.</string>
+    <string name="freeturn_sub_label">Subscription URL</string>
+    <string name="freeturn_sub_desc">URL to fetch servers automatically</string>
+    <string name="freeturn_peer_label">Server address</string>
+    <string name="freeturn_peer_desc">IP and port of the server</string>
+    <string name="freeturn_n_label">Parallel connections</string>
+    <string name="freeturn_n_desc">Higher value can improve speed</string>
+    <string name="freeturn_spc_label">Connections per VK persona</string>
+    <string name="freeturn_spc_desc">How many parallel connections share one VK auth before a new one is requested. Fewer auths means lower captcha/ban risk, but they all go down together</string>
+    <string name="freeturn_obf_profile_label">Obf Profile</string>
+    <string name="freeturn_obf_key_label">Obf Key (hex)</string>
+    <string name="freeturn_obf_key_desc">32 bytes hex key (64 characters)</string>
+    <string name="freeturn_dns_mode_label">DNS Mode</string>
+    <string name="freeturn_dns_mode_desc">Resolver for the client\'s own VK auth requests before the tunnel is up - not routing for your tunneled traffic. Auto tries UDP first, falls back to DoH</string>
+    <string name="freeturn_dns_servers_label">DNS Servers</string>
+    <string name="freeturn_dns_servers_desc">Custom UDP resolvers for that bootstrap lookup, comma separated - needed if your carrier blocks third-party DNS/DoH</string>
+    <string name="freeturn_dns_servers_placeholder" translatable="false">8.8.8.8,77.88.8.8:53</string>
+    <string name="freeturn_client_id_label">Client ID</string>
+    <string name="freeturn_client_id_desc">Unique identifier for server allowlist</string>
+    <string name="freeturn_obf_timing_label">Obf Timing</string>
+    <string name="freeturn_obf_timing_desc">Packet delay for RTP mimicry (e.g. 20ms); 0=off</string>
+    <string name="freeturn_platform_label">Platform</string>
+    <string name="freeturn_platform_desc">Device class the VK auth persona pretends to be (UA, TLS fingerprint, client hints). Only affects sign-in, not the tunnel itself</string>
+    <string name="freeturn_transport_label">Transport to TURN relay</string>
+    <string name="freeturn_transport_desc">TCP/TLS is more compatible; UDP can be faster but is more often blocked by DPI</string>
+    <string name="freeturn_captcha_mode_label">Captcha</string>
+    <string name="freeturn_captcha_mode_auto">Auto</string>
+    <string name="freeturn_captcha_mode_advanced">Advanced</string>
+    <string name="freeturn_captcha_mode_manual">Manual</string>
+    <string name="freeturn_captcha_mode_auto_desc">The core solves VK captcha on its own; when it can\'t, it\'s solved in the app browser</string>
+    <string name="freeturn_captcha_mode_advanced_desc">As auto, but with the proof of work from a real browser engine run in the background - VK asks for a manual check less often</string>
+    <string name="freeturn_captcha_mode_manual_desc">Solve VK captcha in the app browser right away</string>
+    <string name="freeturn_mode_label">Tunnel mode</string>
+    <string name="freeturn_provider_label">Route</string>
+    <string name="freeturn_provider_vk" translatable="false">VK</string>
+    <string name="freeturn_provider_direct" translatable="false">Direct</string>
+    <string name="freeturn_provider_direct_desc">Connects straight to the server</string>
+    <string name="freeturn_bond_label">Bond sessions</string>
+    <string name="freeturn_bond_desc">Spread each TCP connection across all sessions</string>
+    <string name="freeturn_kcp_settings_title">KCP (TCP mode)</string>
+    <string name="freeturn_kcp_nodelay_label">Fast mode (nodelay)</string>
+    <string name="freeturn_kcp_nodelay_desc">Lower latency, more overhead</string>
+    <string name="freeturn_kcp_interval_label">Interval (ms)</string>
+    <string name="freeturn_kcp_interval_desc">Lower = more responsive, more overhead</string>
+    <string name="freeturn_kcp_resend_label">Fast resend threshold</string>
+    <string name="freeturn_kcp_resend_desc">Duplicate ACKs before resend; 0 = off</string>
+    <string name="freeturn_kcp_nc_label">Disable congestion control</string>
+    <string name="freeturn_kcp_nc_desc">Can help on lossy mobile links</string>
+    <string name="freeturn_kcp_sndwnd_label">Send window (packets)</string>
+    <string name="freeturn_kcp_sndwnd_desc">Higher = more throughput, more memory</string>
+    <string name="freeturn_kcp_rcvwnd_label">Receive window (packets)</string>
+    <string name="freeturn_kcp_rcvwnd_desc">Higher = more throughput, more memory</string>
+    <string name="freeturn_kcp_mtu_label">Segment MTU (bytes)</string>
+    <string name="freeturn_kcp_mtu_desc">Must match the server</string>
+    <string name="freeturn_kcp_acknodelay_label">Send ACKs immediately</string>
+    <string name="freeturn_kcp_acknodelay_desc">Lower latency, more overhead</string>
+    <string name="qwdtt_peer_label">Server address</string>
+    <string name="qwdtt_peer_desc">IP and port of the server</string>
+    <string name="qwdtt_hashes_label">Call IDs</string>
+    <string name="qwdtt_hashes_desc">VK: «https://vk.com/call/join/[ID]». Multiple IDs can be separated by commas.</string>
+    <string name="qwdtt_password_label">Connection password</string>
+    <string name="qwdtt_workers_label">Parallel connections</string>
+    <string name="qwdtt_workers_desc">Higher value can improve speed</string>
+    <string name="qwdtt_raw_port_label">Raw port</string>
+    <string name="qwdtt_raw_port_desc">The server\'s -listen-raw port. When set, VPN without Xray runs straight through the kernel, without hev</string>
+    <string name="qwdtt_advanced_settings">Advanced Settings</string>
+    <string name="csqtt_hashes_desc">VK: «https://vk.com/call/join/[ID]». Up to %1$d IDs, separated by commas.</string>
+    <string name="csqtt_workers_desc">In groups of %1$d, up to %2$d. Used now: %3$d</string>
+    <string name="csqtt_turn_tcp_desc">TCP/TLS gets through restrictive networks more often; UDP can be faster</string>
+    <string name="csqtt_gooby_label">Gooby</string>
+    <string name="csqtt_gooby_desc">Experimental DPI bypass: splits the first TURN requests and the TLS ClientHello into small pieces while connecting. Try it if TCP/TLS gets blocked</string>
+    <string name="csqtt_gooby_strategy_label">Gooby strategy</string>
+    <string name="csqtt_gooby_strategy_desc">Gentle splits less and doesn\'t lower TTL; extended splits the finest</string>
+    <string name="csqtt_gooby_strategy_current">Standard</string>
+    <string name="csqtt_gooby_strategy_gentle">Gentle</string>
+    <string name="csqtt_gooby_strategy_extended">Extended</string>
+    <string name="qwdtt_obfs_label">Obfuscation</string>
+    <string name="qwdtt_turn_tcp_label">Transport to TURN relay</string>
+    <string name="qwdtt_turn_tcp_desc">TCP is more compatible with restrictive networks; UDP can be faster</string>
+    <string name="qwdtt_notls_label">Direct mode (no DTLS)</string>
+    <string name="qwdtt_notls_desc">Only enable if the server was started with -listen-direct - otherwise the connection will fail</string>
+    <string name="qwdtt_manual_captcha_label">Manual Captcha</string>
+    <string name="qwdtt_manual_captcha_desc">Always solve VK captcha in app browser instead of letting the core try to solve it automatically first</string>
+    <string name="qwdtt_go_dns_label">DNS resolver</string>
+    <string name="qwdtt_go_dns_desc">Resolver for VK requests before the tunnel is up: yandex, cloudflare, google, doh-yandex, doh-cloudflare, doh-google, operator (the current network\'s DNS), custom:IP or doh:URL. If it doesn\'t answer, the current network\'s DNS is tried</string>
+    <string name="qwdtt_device_id_label">Device ID</string>
+    <string name="qwdtt_device_id_placeholder">This device\'s ID</string>
+    <string name="qwdtt_device_id_desc">The server binds the password to device IDs. Leave empty for this device\'s ID</string>
+    <string name="local_listen_address">Local listen address</string>
+    <string name="local_port_help_text">Turnable and FreeTurn don\'t produce a standard proxy - they open a raw tunnel endpoint at this address.</string>
+    <string name="local_port_help_secondary">The app\'s own Xray connects here automatically to turn it into an Xray link or a VPN. Change this only if you want to point a separate VPN app (WireGuard, v2RayTun, etc.) at the tunnel directly, bypassing Xray.</string>
+    <string name="client_socks_help_text">olcRTC, WebDAV, qWDTT and OpenFlux don\'t use a VPN protocol - they run a local SOCKS5 proxy directly at this address.</string>
+    <string name="client_socks_help_secondary">Xray uses this address as the upstream for Dual-route. Xray isn\'t required for full-device VPN routing - VPN mode can connect to this SOCKS5 proxy directly. You can also point any other app that supports SOCKS5 proxies at the same address.</string>
+
+    <!-- General Actions -->
+    <string name="copy">Copy</string>
+    <string name="share">Share</string>
+    <string name="save">Save</string>
+    <string name="clear">Clear</string>
+    <string name="more_options">More options</string>
+
+    <!-- Logs Screen (Logs) -->
+    <string name="logs_title">Logs</string>
+    <string name="no_logs">No logs</string>
+    <string name="new_logs">New logs</string>
+    <string name="logs_filter">Log level</string>
+    <string name="logs_level_all">All</string>
+    <string name="logs_level_info">Info and above</string>
+    <string name="logs_level_warn">Warnings and errors</string>
+    <string name="logs_level_error">Errors only</string>
+
+    <!-- Onboarding Screen (Onboarding) -->
+    <string name="onboarding_title" translatable="false">WireTurn</string>
+    <string name="onboarding_subtitle">Free internet over calls, video meetings, clouds and documents</string>
+    <string name="onboarding_feature_tunnels_title">Seven tunnel kernels</string>
+    <string name="onboarding_feature_tunnels_desc">Turnable, olcRTC, FreeTurn, qWDTT, CSQTT, OpenFlux and WebDAV</string>
+    <string name="onboarding_feature_xray_title">Xray on top of the tunnel</string>
+    <string name="onboarding_feature_xray_desc">VLESS, Trojan, Hysteria2 and WireGuard</string>
+    <string name="onboarding_feature_vpn_title">VPN for the whole device</string>
+    <string name="onboarding_feature_vpn_desc">Or only for the apps you choose</string>
+    <string name="onboarding_permissions_desc">So the tunnel keeps running in the background</string>
+    <string name="onboarding_permission_notifications_desc">Connection status and quick controls</string>
+    <string name="onboarding_permission_battery_title">Background work</string>
+    <string name="onboarding_permission_battery_desc">Otherwise battery saving may stop the tunnel</string>
+    <string name="onboarding_allow">Allow</string>
+    <string name="onboarding_granted">Allowed</string>
+    <string name="onboarding_ready_title">All set</string>
+    <string name="onboarding_ready_desc">Add your first profile — from a link, QR code, file or subscription</string>
+    <string name="onboarding_later">Later</string>
+
+    <!-- OTA Update -->
+    <string name="update_title">Update</string>
+    <string name="update_tap_to_check">Tap to check</string>
+    <string name="update_checking">Checking…</string>
+    <string name="update_available">Version %1$s available</string>
+    <string name="update_download">Download</string>
+    <string name="update_downloading_short">Downloading…</string>
+    <string name="update_ready_desc_short">Ready to install</string>
+    <string name="update_install">Install</string>
+    <string name="update_no_update">Latest version installed</string>
+    <string name="update_error">Error: %1$s</string>
+
+    <!-- UI and Privacy -->
+    <string name="dynamic_theme_title">System colors</string>
+    <string name="dynamic_theme_desc">Material You</string>
+    <string name="app_appearance">App Appearance</string>
+    <string name="theme_title">Theme</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_system">System</string>
+    <string name="localization_title">Localization</string>
+    <string name="lang_title">Interface Language</string>
+    <string name="lang_system">System</string>
+    <string name="lang_en">English</string>
+    <string name="lang_ru">Russian</string>
+    <string name="privacy_mode_title">Privacy mode</string>
+    <string name="privacy_mode_desc">Hides IP and ports</string>
+    <string name="profiles_gesture_title">Swipe up to open profiles</string>
+    <string name="profiles_gesture_desc">Swiping up from the bottom of the home screen opens the profiles list</string>
+    <string name="unstable_updates_title">Beta versions</string>
+    <string name="unstable_updates_desc">Check for unstable updates</string>
+    <string name="wait_for_network_title">Wait for network</string>
+    <string name="wait_for_network_desc">When connection is lost, the tunnel will wait for Wi-Fi or mobile network availability</string>
+    <string name="restart_on_network_change_title">Restart on network change</string>
+    <string name="restart_on_network_change_desc">Automatically restart the tunnel when the network changes: Wi-Fi ↔ mobile, another SIM, a reconnect</string>
+    <string name="settings_eternal_watchdog_title">Eternal watchdog</string>
+    <string name="settings_eternal_watchdog_desc">No limit on restart attempts: the tunnel keeps trying to start until it succeeds, waiting longer between attempts up to the maximum interval. The VPN stays up in the meantime</string>
+    <string name="settings_eternal_watchdog_interval">Maximum interval (min)</string>
+    <string name="settings_eternal_watchdog_interval_desc">The longest wait between attempts, 1 to 1440 minutes. A network change starts the next attempt right away</string>
+
+    <string name="client_dns_label">DNS server</string>
+    <string name="client_dns_desc">Default for olcRTC profiles that don\'t set their own DNS server.</string>
+    <string name="client_socks_auth">SOCKS5 authentication</string>
+    <string name="client_socks_auth_desc">Protect the kernel\'s own SOCKS5 with login and password</string>
+    <string name="client_socks_auth_not_supported_by_kernel">Not applicable - %1$s\'s SOCKS5 doesn\'t support authentication</string>
+    <string name="client_socks_user">Username</string>
+    <string name="client_socks_pass">Password</string>
+
+    <string name="go_internal_dns_title">Go internal resolver</string>
+    <string name="go_internal_dns_desc">Force Go core to use its internal resolver. Can help with IPv6 issues.</string>
+
+    <string name="custom_certs_title">Built-in certificate set</string>
+    <string name="custom_certs_desc">Ensures SSL works on older devices. Disable if you want to use only certificates installed in the Android system.</string>
+
+    <string name="network_settings_title">Network</string>
+
+    <!-- Captcha Setup -->
+    <string name="captcha_settings_title">Captcha</string>
+    <string name="partial_captcha_alerts_title">Captcha while the tunnel works</string>
+    <string name="partial_captcha_alerts_desc">A home screen card and a notification when some connections wait for a captcha. Without them it expires on its own, and the tunnel keeps running on the rest</string>
+    <string name="captcha_style_mod_title">WebView styling</string>
+    <string name="captcha_style_mod_desc">Hides unnecessary VK elements and adapts the UI to the app theme</string>
+    <string name="captcha_force_tint_title">Color scheme</string>
+    <string name="captcha_force_tint_desc">Choose how to tint captcha elements</string>
+    <string name="captcha_color_original">Original</string>
+    <string name="captcha_color_primary">Primary</string>
+
+    <!-- Ping check -->
+    <string name="ping_error">Error</string>
+    <string name="ping_failed_short">Failed</string>
+    <string name="ping_ms">%1$d ms</string>
+
+    <!-- Errors and system messages -->
+    <string name="error_core_crashed">Tunnel crashed %1$d times — check settings</string>
+    <string name="error_settings_empty">Client settings not filled</string>
+    <string name="error_socks_public_requires_auth">SOCKS5 outside localhost needs a password</string>
+    <string name="error_socks_public_no_auth_support">This kernel\'s SOCKS5 works on localhost only</string>
+    <string name="error_core_not_started">Tunnel failed to start</string>
+    <string name="log_xray_invalid_config">* [Xray] Invalid or missing config, startup canceled</string>
+    <string name="error_update_url_not_found">Update URL not found</string>
+    <string name="error_update_file_not_found">Update file not found</string>
+    <string name="error_no_connection">No server connection</string>
+    <string name="error_apk_not_found">APK not found in release</string>
+    <string name="error_download_failed">Download error: %1$s</string>
+    <string name="log_core_command">* [Core] Command: %1$s</string>
+    <string name="log_core_sidecar_command">* [Core] Sidecar: %1$s</string>
+    <string name="log_core_sidecar_exited">* [Core] Sidecar exited (code: %1$d), restarting the kernel</string>
+    <string name="log_core_start">* [Core] TUNNEL STARTING: %1$s</string>
+    <string name="log_core_suppressed">* [Core] TUNNEL SUPPRESSED (DIRECT ROUTE)</string>
+    <string name="log_core_stopped">* [Core] PROCESS STOPPED (Code: %1$d)</string>
+    <string name="log_core_startup_failed">* [Core] Startup error, watchdog not activated</string>
+    <string name="log_core_quick_exit">* [Core] Quick exit (%1$dms) — check connection details and settings</string>
+    <string name="log_core_watchdog_limit">* [Core] WATCHDOG: attempt limit exceeded (%1$d), stopping</string>
+    <string name="log_core_watchdog_restart">* [Core] WATCHDOG: restarting in %1$dms (attempt %2$d/%3$d)</string>
+    <string name="log_core_watchdog_restart_eternal">* [Core] WATCHDOG: restarting in %1$dms (attempt %2$d, no limit)</string>
+    <string name="log_core_watchdog_wake">* [Core] WATCHDOG: network changed — next attempt now</string>
+    <string name="log_core_network_change">* [Core] NETWORK CHANGE (%1$s → %2$s) — RESTARTING</string>
+    <string name="log_core_default_network">* [Core] Primary network: %1$s</string>
+    <string name="log_core_network_changed">* [Core] Network change: %1$s → %2$s</string>
+    <string name="log_core_network_reconnect">* [Core] NETWORK RECONNECT (%1$s) — RESTARTING</string>
+    <string name="log_core_network_reconnected">* [Core] Network reconnect: %1$s</string>
+    <string name="network_sim_slot">SIM %1$d</string>
+    <string name="log_core_connection_timeout">* [Core] CONNECTION TIMEOUT (2m) — RESTARTING</string>
+    <string name="log_core_no_network_waiting">* [Core] NO NETWORK — WAITING</string>
+    <string name="log_core_stop_ui">* [Core] STOPPED</string>
+    <string name="log_core_too_many_remote_not_ready">* [Core] TOO MANY \"REMOTE NOT READY\" / \"OPENSTREAM FAILED\" — restarting</string>
+    <string name="log_core_reconnect_restart">* [Core] Client reconnection detected — restarting</string>
+    <string name="log_core_webdav_too_many_refused">* [Core] TOO MANY \"CONNECTION REFUSED\" — restarting</string>
+    <string name="log_core_webdav_backends_unreachable">* [Core] ALL WEBDAV BACKENDS UNREACHABLE — restarting</string>
+    <string name="log_core_profile_summary">* [Core] Profile summary: Kernel: %1$s, Xray: %2$s</string>
+    <string name="log_core_foreground_failed">* [Core] Failed to start foreground: %1$s</string>
+    <string name="log_core_dual_route_config_changed">* [Core] Dual-route config changed, suppressing until route is determined</string>
+    <string name="log_core_config_changed">* [Core] Config changed, restarting binary</string>
+    <string name="log_core_tun_mode_changed">* [Core] VPN mode changed (kernel TUN / hev), restarting binary</string>
+    <string name="log_core_tun_settings_changed">* [Core] VPN settings changed, restarting binary with a new TUN</string>
+    <string name="log_core_tun_retry">* [Core] TUN wasn\'t handed to the kernel, restarting binary</string>
+
+    <string name="log_xray_starting">* [Xray] Starting: %1$s</string>
+    <string name="log_xray_exited">* [Xray] Process exited with code %1$d</string>
+    <string name="log_xray_error">* [Xray] Error: %1$s</string>
+    <string name="log_byedpi_starting">* [ByeDPI] Starting: %1$s</string>
+    <string name="log_byedpi_exited">* [ByeDPI] Process exited with code %1$d</string>
+    <string name="log_byedpi_failed">* [ByeDPI] Didn\'t start, Xray runs without the DPI bypass route: %1$s</string>
+    <string name="log_xray_stopped_by_user">* [Xray] Stopped</string>
+    <string name="log_xray_watchdog_limit">* [Xray] Watchdog limit reached (%1$d)</string>
+    <string name="log_xray_watchdog_restart">* [Xray] Restarting in %1$dms (attempt %2$d/%3$d)</string>
+    <string name="log_xray_watchdog_restart_eternal">* [Xray] Restarting in %1$dms (attempt %2$d, no limit)</string>
+    <string name="log_xray_watchdog_wake">* [Xray] Network changed — restarting now</string>
+    <string name="log_xray_config_change_restart">* [Xray] Restarting due to config change</string>
+    <string name="log_xray_network_reload">* [Xray] Network changed — reloading</string>
+    <string name="log_xray_foreground_failed">* [Xray] Failed to start foreground: %1$s</string>
+
+    <string name="log_vpn_service_active">* [VPN] Service already running or starting (status=%1$s, job=%2$b)</string>
+    <string name="log_vpn_foreground_failed">* [VPN] Failed to start foreground: %1$s</string>
+    <string name="log_vpn_establishing">* [VPN] Establishing TUN (hev-socks5-tunnel)</string>
+    <string name="log_vpn_native_establishing">* [VPN] Establishing TUN for the kernel (address %1$s, MTU %2$d)</string>
+    <string name="log_vpn_native_handed">* [VPN] TUN handed to the kernel</string>
+    <string name="log_vpn_always_on_start">* [VPN] Started by the system (always-on VPN), starting the current profile</string>
+    <string name="log_vpn_always_on_no_target">* [VPN] Nothing to route the VPN to after the always-on start, stopping</string>
+    <string name="log_vpn_filtering_disabled">* [VPN] App filtering disabled: all traffic through VPN</string>
+    <string name="log_vpn_exclude_failed">* [VPN] Could not exclude %1$s: %2$s</string>
+    <string name="log_vpn_include_failed">* [VPN] Could not include %1$s: %2$s</string>
+    <string name="log_vpn_include_empty">* [VPN] Include mode with empty list: no apps will use VPN</string>
+    <string name="log_vpn_tun_failed">* [VPN] Failed to establish TUN interface (hev-socks5-tunnel)</string>
+    <string name="log_vpn_starting">* [VPN] Starting (hev-socks5-tunnel, fd=%1$d, proxy=%2$s)</string>
+    <string name="log_vpn_start">* [VPN] Started (hev-socks5-tunnel)</string>
+    <string name="log_vpn_error">* [VPN] Error: %1$s (hev-socks5-tunnel)</string>
+    <string name="log_vpn_stopped">* [VPN] TUN stopped (hev-socks5-tunnel)</string>
+    <string name="log_vpn_stop_error">* [VPN] Stop error: %1$s (hev-socks5-tunnel)</string>
+    <string name="log_vpn_restarting_config">* [VPN] Restarting due to settings change or recovery</string>
+    <string name="log_vpn_retarget">* [VPN] Switching relay target without dropping TUN, proxy=%1$s</string>
+    <string name="log_vpn_retarget_no_tun">* [VPN] Target update requested but TUN isn\'t up - ignored</string>
+    <string name="log_dual_route_direct_established">* [DualRoute] Direct connection established, suppressing tunnel</string>
+    <string name="log_dual_route_direct_lost">* [DualRoute] Direct connection lost, unsuppressing tunnel</string>
+    <string name="log_dual_route_unreachable_start_tunnel">* [DualRoute] Routes unreachable, starting tunnel</string>
+    <string name="log_dual_route_check_failed">* [DualRoute] Failed to trigger check: %1$s</string>
+
+    <string name="error_invalid_auth_key">Invalid authorization key</string>
+    <string name="log_core_slow_network_watchdog">* [Core] SLOW NETWORK DETECTED — increasing watchdog delay</string>
+    <string name="error_turnable_failed">Turnable error: %1$s</string>
+    <string name="error_room_not_found">Room not found</string>
+    <string name="error_turnable_vk_captcha_failed">VK captcha failed</string>
+    <string name="turnable_captcha_title">VK captcha</string>
+    <string name="turnable_captcha_hint">Pass the VK check - Turnable will continue on its own</string>
+    <string name="turnable_captcha_script_failed">Could not get the captcha script from Turnable. Restart the connection and try again.</string>
+    <string name="error_turnable_vk_flood">VK flood limit</string>
+    <string name="error_turnable_auth_rejected">Server rejected authorization</string>
+    <string name="error_freeturn_server_outdated">Update the FreeTurn server</string>
+
+    <string name="error_release_info_failed">Could not get release information</string>
+    <string name="error_process_no_output">Process finished with no output (code: %1$d)</string>
+    <string name="error_sidecar_failed">Local SOCKS5 didn\'t start</string>
+    <string name="error_sidecar_port_in_use">SOCKS5 port %1$s is already in use</string>
+    <string name="error_kernel_unsupported_device">Kernel doesn\'t support this device</string>
+    <string name="error_critical_format">* CRITICAL ERROR: %1$s</string>
+    <string name="error_connecting">Connection error</string>
+    <string name="error_platform_unavailable">Platform unavailable</string>
+    <string name="error_kernel_or_settings">Problem with core or settings</string>
+    <string name="error_webdav_backend_unreachable">WebDAV backend is unreachable</string>
+    <string name="error_webdav_server_unavailable">WebDAV tunnel server is unavailable</string>
+    <string name="error_openflux_vyandex_wrong_doc">Document doesn\'t support Volga</string>
+    <string name="error_openflux_yandex_wrong_doc">Document only works via Volga</string>
+    <string name="error_openflux_doc_not_found">Document not found</string>
+    <string name="error_openflux_telemost_not_found">Telemost conference not found</string>
+    <string name="error_openflux_yandex_captcha">Yandex requires a captcha</string>
+    <string name="error_openflux_yandex_login">Document requires a Yandex login</string>
+    <string name="error_openflux_mailru_login">Document requires a Mail.ru login</string>
+    <string name="error_openflux_mailru_forbidden">Mail.ru won\'t open the document: sign in again or allow editing by link</string>
+    <string name="openflux_mailru_signin_title">Mail.ru sign-in</string>
+    <string name="openflux_mailru_sign_in">Sign in to Mail.ru</string>
+    <string name="openflux_mailru_sign_in_desc">Mail.ru opens a document only for a signed-in account. Use a different account than the node\'s: on one account Mail.ru drops the connection. One sign-in serves every Mail.ru profile</string>
+    <string name="openflux_mailru_signed_in">Signed in</string>
+    <string name="openflux_mailru_signed_in_desc">Serves every Mail.ru profile. The account must differ from the node\'s. Tap to sign out</string>
+    <string name="openflux_mailru_signin_done">Signed in to Mail.ru</string>
+    <string name="openflux_mailru_sign_out_title">Sign out of Mail.ru?</string>
+    <string name="openflux_mailru_sign_out_desc">Mail.ru profiles won\'t open their documents until you sign in again. A running tunnel picks this up on its next start.</string>
+    <string name="openflux_mailru_sign_out">Sign out</string>
+    <string name="error_openflux_cups_rooms_gone">Cups rooms are closed</string>
+    <string name="error_openflux_cups_rooms_unreachable">Cups rooms are not responding</string>
+    <string name="error_openflux_avito_rooms_unreachable">Avito rooms are not responding</string>
+    <string name="error_openflux_avito_bad_rooms">Invalid Avito room list</string>
+    <string name="error_openflux_key_mismatch">Encryption key doesn\'t match the node</string>
+    <string name="error_openflux_dns_lookup_failed">DNS lookup failed: %1$s</string>
+
+    <!-- Notifications -->
+    <string name="notification_title" translatable="false">WireTurn</string>
+    <string name="notification_channel_description">Status and management notification</string>
+    <string name="captcha_channel_name">Captcha notifications</string>
+    <string name="captcha_channel_description">Notifications for captcha requirements</string>
+    <string name="xray_protocol_label">Protocol</string>
+    <string name="wg_short" translatable="false">WG</string>
+    <string name="vpn_short" translatable="false">VPN</string>
+    <string name="captcha_notification_title">Captcha required</string>
+    <string name="captcha_notification_text">Tap to complete check</string>
+    <string name="captcha_partial_title">Some connections need a captcha</string>
+    <string name="captcha_partial_notification_text">The tunnel isn\'t running at full capacity. Tap to complete check</string>
+    <string name="captcha_card_desc">The tunnel can\'t connect without it</string>
+    <string name="captcha_partial_card_desc">The tunnel works, but not over all connections. Complete the check to bring the rest back</string>
+    <string name="captcha_card_action">Solve</string>
+    <string name="error_notification_title">Startup failed</string>
+    <string name="tile_active">Active</string>
+    <string name="tile_captcha">Captcha!</string>
+    <string name="notification_restart">Restarting (%1$d/%2$d)…</string>
+    <string name="notification_restart_eternal">Restarting (%1$d)…</string>
+    <string name="notification_network_change">Network change, reconnecting…</string>
+    <string name="vless" translatable="false">VLESS</string>
+    <string name="trojan" translatable="false">Trojan</string>
+    <string name="hysteria2" translatable="false">Hysteria2</string>
+    <string name="uri" translatable="false">URI</string>
+    <!-- UI elements and formatting -->
+    <string name="dash" translatable="false">—</string>
+    <string name="ping_unknown" translatable="false">\?</string>
+    <string name="version_format" translatable="false">v%1$s</string>
+    <string name="clipboard_label_socks5">Xray SOCKS5</string>
+    <string name="clipboard_label_http">Xray HTTP</string>
+
+    <string name="core_auto_launch_active">Auto-launch active</string>
+    <string name="settings_auto_launch_title">Auto-launch</string>
+    <string name="settings_auto_launch_desc">Start tunnel only when internet is restricted</string>
+    <string name="settings_auto_launch_url">Check URL</string>
+    <string name="settings_auto_launch_interval">Check interval (min)</string>
+    <string name="settings_intent_api_title">Control from other apps</string>
+    <string name="settings_intent_api_desc">Allow Tasker and other apps to start and stop the tunnel and turn VPN mode on and off. When on, any app on the device can do it</string>
+    <string name="diagnostics_settings_title">Diagnostics</string>
+    <string name="settings_ping_url">Ping address</string>
+    <string name="settings_country_detection_title">Exit country detection</string>
+    <string name="country_detection_auto">Auto (try all)</string>
+    <string name="country_detection_cloudflare">Cloudflare</string>
+    <string name="country_detection_ipinfo" translatable="false">ipinfo.io</string>
+    <string name="country_detection_ipwhois" translatable="false">ipwho.is</string>
+    <string name="country_detection_ipsb" translatable="false">ip.sb</string>
+    <string name="country_detection_ipapico" translatable="false">ipapi.co</string>
+    <string name="auto_launch_override_title">Manual control disabled</string>
+    <string name="auto_launch_override_desc">Tunnel is currently managed by auto-launch. To perform manual control, you need to disable auto-launch.</string>
+    <string name="auto_launch_disable_and_continue">Disable and continue</string>
+
+    <!-- Xray link setup (VLESS / Trojan / Hysteria2) -->
+    <string name="xray_uri_config_label">Configuration URI</string>
+    <string name="xray_uri_config_supported_protocols">Supported: VLESS, Trojan, Hysteria2</string>
+    <string name="xray_uri_link_placeholder">vless://…</string>
+    <string name="xray_uri_dual_route">Dual-route mode</string>
+    <string name="xray_uri_dual_route_settings_title">Dual Route settings</string>
+    <string name="xray_uri_dual_route_short">Dual-route</string>
+    <string name="xray_uri_dual_route_desc">Prefer a direct connection to the server, falling back to local tunnel if direct route is restricted</string>
+    <string name="xray_uri_hc_interval">Health check interval (sec)</string>
+    <string name="xray_uri_hc_destination">Health check URL</string>
+    <string name="xray_uri_hc_destination_desc">URL probed by the load balancer to pick the healthy route</string>
+    <string name="xray_uri_socks5_chain" translatable="false">SOCKS5 chain</string>
+    <string name="xray_uri_socks5_chain_short" translatable="false">Chain</string>
+    <string name="xray_uri_socks5_chain_desc">Route this link\'s connection through the kernel\'s local SOCKS5 instead of using it directly</string>
+    <string name="xray_uri_socks5_chain_hysteria2_unsupported">Not supported for Hysteria2 links</string>
+
+    <!-- Profile summary tags (kernel-specific non-default options) - deliberately untranslated,
+         same as other short jargon-y kernel tags (e.g. xray_uri_socks5_chain_short above). -->
+    <string name="kernel_tag_call_count" translatable="false">×%1$d</string>
+    <string name="kernel_tag_legacy_codec" translatable="false">Legacy Codec</string>
+    <string name="kernel_tag_full_encryption" translatable="false">Full Enc</string>
+    <string name="kernel_tag_no_auto_restart" translatable="false">No Auto-Restart</string>
+    <string name="kernel_tag_encrypted" translatable="false">Encrypted</string>
+    <string name="kernel_tag_bond" translatable="false">Bond</string>
+    <string name="kernel_tag_direct" translatable="false">Direct</string>
+    <string name="kernel_tag_no_tls" translatable="false">No TLS</string>
+    <string name="kernel_tag_turn_tcp" translatable="false">TURN-TCP</string>
+    <string name="kernel_tag_native_tun" translatable="false">TUN</string>
+    <string name="kernel_tag_video_obfs" translatable="false">Video Obfs</string>
+    <string name="kernel_tag_qr" translatable="false">QR</string>
+    <string name="kernel_tag_tile" translatable="false">Tile</string>
+    <string name="kernel_tag_manual_captcha" translatable="false">Manual Captcha</string>
+    <string name="kernel_tag_no_server" translatable="false">Serverless</string>
+
+    <string name="xray_uri_mux">Mux concurrency</string>
+    <string name="xray_from_profile">From Xray profile</string>
+    <string name="xray_uri_mux_desc">Enable Mux multiplexing. 0 disables, >0 sets concurrency. Incompatible with XTLS Vision.</string>
+    <string name="direct_route_active">Direct route</string>
+
+    <!-- Warnings -->
+    <string name="warn_unsupported_arch_title">Architecture not supported</string>
+    <string name="warn_unsupported_arch_desc">Your device uses an architecture (%1$s) not supported by the built-in binaries. The app may not work correctly or fail to start.\n\nSupported architectures: arm64-v8a, x86_64, armeabi-v7a, x86.</string>
+
+    <string name="mismatch_title">Protocol mismatch</string>
+    <string name="xray_uri_mismatch_tcp">%1$s\'s route only carries TCP (VLESS, Trojan)</string>
+    <string name="xray_uri_mismatch_udp">%1$s\'s route only carries UDP (WireGuard, Hysteria2)</string>
+    <string name="warn_vpn_requires_xray">VPN mode requires Xray to be enabled!</string>
+
+    <string name="unsaved_changes_title">Unsaved changes</string>
+    <string name="unsaved_changes_desc">You have unsaved changes. Do you want to save them before leaving?</string>
+    <string name="btn_discard">Discard</string>
+
+    <!-- QR Import and Advanced Parameters -->
+    <string name="qr_import">QR Code</string>
+    <string name="qr_scan_desc">Point the camera at the configuration QR code to import</string>
+    <string name="qr_frame_progress">Frame %1$d of %2$d — keep the camera pointed at the screen</string>
+    <string name="qr_scan_progress">Collected %1$d of %2$d parts — keep scanning</string>
+    <string name="qr_force_static_label">Single QR code</string>
+    <string name="qr_force_static_hint">For scanning with other apps that don\'t support multi-frame codes; may not scan reliably</string>
+    <string name="settings_group_kernel_params">Kernel settings</string>
+    <string name="default_vk_calls_title">VK calls</string>
+    <string name="default_vk_calls_label">Default call IDs</string>
+    <string name="default_vk_calls_desc">For profiles that leave their call IDs blank. Several, comma-separated: FreeTurn, qWDTT and CSQTT use all of them, Turnable the first. \"https://vk.com/call/join/[ID]\" links work too</string>
+    <string name="settings_group_kernel_socks5">Kernel SOCKS5 settings</string>
+    <string name="xray_settings_group_connection">Connection</string>
+    <string name="xray_protocol_desc">Choose protocol for Xray-core</string>
+    <string name="protocol_wireguard" translatable="false">WireGuard</string>
+    <string name="connection_settings_title">Advanced Settings</string>
+    <string name="connection_settings_desc">Tunnel addresses, DNS, Xray and VPN settings</string>
+    <string name="xray_settings_title">Xray Settings</string>
+    <string name="xray_settings_desc">DNS, routing, DPI bypass with ByeDPI and other advanced Xray options</string>
+    <string name="xray_settings_group_dns">DNS</string>
+    <string name="xray_settings_dns_label">DNS servers</string>
+    <string name="xray_settings_dns_desc">Comma-separated, used by Xray to resolve domains through the tunnel</string>
+    <string name="xray_settings_fakedns_label">FakeDNS</string>
+    <string name="xray_settings_fakedns_desc">Serve synthetic IPs and recover the real domain by sniffing, for apps that resolve before connecting</string>
+    <string name="xray_settings_group_routing">Routing</string>
+    <string name="routing_presets_title">Presets</string>
+    <string name="routing_presets_desc">Fills in the direct routes. Save the settings to apply</string>
+    <string name="routing_presets_no_geo">The geo resources aren\'t downloaded - geosite:/geoip: rules need them, download them above</string>
+    <string name="routing_preset_custom">Custom</string>
+    <string name="routing_import_title">Import routing profile</string>
+    <string name="routing_import_desc">A Happ or INCY profile: link, base64 or JSON</string>
+    <string name="routing_import_field_label">Profile</string>
+    <string name="routing_import_paste">Paste</string>
+    <string name="routing_import_hint">Replaces the direct and blocked routes. Save the settings to apply</string>
+    <string name="routing_import_invalid">Not a routing profile. A link to a URL isn\'t supported - paste the profile itself</string>
+    <string name="routing_import_name">Name: %1$s</string>
+    <string name="routing_import_direct">Direct routes: %1$d</string>
+    <string name="routing_import_block">Blocked: %1$d</string>
+    <string name="routing_import_dns">DNS: %1$s</string>
+    <string name="routing_import_fakedns_on">FakeDNS: on</string>
+    <string name="routing_import_fakedns_off">FakeDNS: off</string>
+    <string name="routing_import_geo_download">Geo resources: %1$s - downloaded on apply</string>
+    <string name="routing_import_geo_installed">Geo resources: %1$s - already installed</string>
+    <string name="routing_import_unsupported">Not carried over: %1$s</string>
+    <string name="routing_import_apply">Apply</string>
+    <string name="routing_preset_russia">Russia directly</string>
+    <string name="routing_preset_russia_desc">Russian sites and IPs and the local network bypass the tunnel; ads are blocked</string>
+    <string name="routing_preset_roscomvpn_russia">RoscomVPN: Russia directly</string>
+    <string name="routing_preset_roscomvpn_russia_desc">Russian and Belarusian sites and IPs and the local network bypass the tunnel; ads are blocked</string>
+    <string name="routing_preset_roscomvpn">RoscomVPN</string>
+    <string name="routing_preset_roscomvpn_desc">Russian and Belarusian sites, whitelisted services, games and the local network bypass the tunnel; ads, Windows telemetry and torrent trackers are blocked</string>
+    <string name="routing_preset_roscomvpn_whitelist">RoscomVPN: whitelists only</string>
+    <string name="routing_preset_roscomvpn_whitelist_desc">For whitelist-only mobile internet: only the services and IPs from the whitelists and the local network bypass the tunnel; ads, Windows telemetry and torrent trackers are blocked</string>
+    <string name="routing_preset_needs_geo">Needs the %1$s geo resources - choose them above</string>
+    <string name="routing_preset_unsupported_geo">Doesn\'t work with the %1$s geo resources</string>
+    <string name="routing_preset_local">Local network directly</string>
+    <string name="routing_preset_local_desc">Only the local network bypasses the tunnel; ads are blocked</string>
+    <string name="routing_preset_all_tunnel">Everything through the tunnel</string>
+    <string name="routing_preset_all_tunnel_desc">No direct routes</string>
+    <string name="xray_settings_route_direct_label">Bypass (direct)</string>
+    <string name="xray_settings_route_direct_desc">Comma-separated: domain:example.com, a CIDR range, or geosite:/geoip: categories (need downloaded geo resources) — routed directly, bypassing the tunnel</string>
+    <string name="xray_settings_route_direct_placeholder" translatable="false">geosite:category-ru</string>
+    <string name="xray_settings_route_block_label">Block</string>
+    <string name="xray_settings_route_block_desc">Comma-separated: domain:example.com, a CIDR range, or geosite:/geoip: categories (need downloaded geo resources) — blocked entirely</string>
+    <string name="xray_settings_route_block_placeholder" translatable="false">geosite:category-ads-all</string>
+    <string name="xray_settings_group_dpi">DPI bypass</string>
+    <string name="xray_settings_reload_on_network_change_label">Restart on network change</string>
+    <string name="xray_settings_reload_on_network_change_desc">Restart Xray when switching Wi-Fi ↔ mobile data, so connections to the server don\'t hang on the old network</string>
+    <string name="xray_settings_fragment_label">TLS fragmentation</string>
+    <string name="xray_settings_fragment_desc">Split the TLS handshake of direct connections to the server so DPI can\'t read the domain</string>
+    <string name="xray_settings_byedpi_label" translatable="false">ByeDPI</string>
+    <string name="xray_settings_byedpi_desc">Send the sites below straight out through ByeDPI instead of the tunnel. When direct internet isn\'t available (whitelists), they go through the tunnel</string>
+    <string name="xray_settings_byedpi_route_label">Sites</string>
+    <string name="xray_settings_byedpi_route_desc">geosite:name, geoip:name, a domain or CIDR, comma-separated. Empty — YouTube and Discord domains, no geo files needed</string>
+    <string name="xray_settings_byedpi_route_placeholder">YouTube, Discord</string>
+    <string name="xray_settings_byedpi_args_label">Strategy</string>
+    <string name="xray_settings_byedpi_args_desc">ByeDPI options, as in ByeByeDPI\'s command-line mode. A strategy for your network can be found with the ByeByeDPI app\'s proxy test. No address or port here, the port is set below</string>
+    <string name="xray_settings_byedpi_port_label">Port</string>
+    <string name="xray_settings_byedpi_port_placeholder">Automatic</string>
+    <string name="xray_settings_byedpi_port_desc">Optional: a fixed port on 127.0.0.1 (1024–65535). Empty — a free one on every start</string>
+    <string name="xray_settings_group_geo">Geo resources</string>
+    <string name="xray_settings_group_ping_check">Availability check</string>
+    <string name="xray_settings_ping_concurrency_label">Servers checked at once</string>
+    <string name="xray_settings_ping_concurrency_desc">For a subscription\'s availability check. More is faster but loads the network and the phone</string>
+    <string name="geo_resources_dialog_desc">Needed for geosite:/geoip: entries in the routing rules below</string>
+    <string name="geo_variant_runetfreedom" translatable="false">RunetFreedom</string>
+    <string name="geo_variant_runetfreedom_desc">Domains/IPs blocked in Russia (Roskomnadzor), updated every 6h</string>
+    <string name="geo_variant_v2fly">v2fly (official)</string>
+    <string name="geo_variant_v2fly_desc">Official geoip.dat and domain-list-community data</string>
+    <string name="geo_variant_loyalsoldier">Loyalsoldier (community)</string>
+    <string name="geo_variant_loyalsoldier_desc">Community rule set with finer-grained categories</string>
+    <string name="geo_variant_roscomvpn" translatable="false">RoscomVPN</string>
+    <string name="geo_variant_roscomvpn_desc">Compact RU/BY lists for the RoscomVPN routing preset; no geoip:ru</string>
+    <string name="geo_resources_download">Download</string>
+    <string name="geo_resources_downloading">Downloading…</string>
+    <string name="geo_resources_download_failed">Download failed: %1$s</string>
+    <string name="geo_resources_delete">Delete</string>
+    <string name="geo_resources_delete_confirm_title">Delete geo resources?</string>
+    <string name="geo_resources_delete_confirm_desc">Removes the downloaded geoip.dat/geosite.dat. geosite:/geoip: routing entries will stop working until you download them again.</string>
+    <string name="geo_resources_updated_at">Updated %1$s</string>
+    <string name="geo_resources_not_downloaded">Not downloaded</string>
+    <string name="geo_source_add">Add source</string>
+    <string name="geo_source_edit">Edit source</string>
+    <string name="geo_source_delete">Delete source</string>
+    <string name="geo_source_name_label">Name</string>
+    <string name="geo_source_name_desc">Optional, the host of the geosite.dat link otherwise</string>
+    <string name="geo_source_geoip_label">geoip.dat URL</string>
+    <string name="geo_source_geosite_label">geosite.dat URL</string>
+    <string name="geo_source_url_desc">Direct http(s) link to the file</string>
+    <string name="geo_source_custom_desc">Your own source</string>
+    <string name="geo_source_removed">Removed source</string>
+    <string name="connection_details">Connection details</string>
+    <string name="server_settings_title">Server settings</string>
+    <string name="math_minus" translatable="false">−</string>
+    <string name="math_plus" translatable="false">+</string>
+
+    <!-- Profile Management -->
+    <string name="profiles_title">Profiles</string>
+    <string name="profile_actions">Profile actions</string>
+    <string name="profile_move_up">Move up</string>
+    <string name="profile_move_down">Move down</string>
+    <string name="notification_btn_change_profile">Profile</string>
+    <string name="share_profile">Share</string>
+    <string name="show_qr_code">Show QR Code</string>
+    <string name="profile_create">Create profile</string>
+    <string name="profile_create_hint">Setup connection parameters manually</string>
+    <string name="profile_create_title">Create</string>
+    <string name="profile_add">Add profile</string>
+    <string name="profile_new">New profile</string>
+    <string name="profile_clone">Clone</string>
+    <string name="profile_edit">Edit</string>
+    <string name="profile_edit_config">Configuration</string>
+    <string name="profile_rename">Rename</string>
+    <string name="profile_delete">Delete</string>
+    <string name="profile_export">Export</string>
+    <string name="profile_export_all">Export all</string>
+    <string name="profile_export_save">Save to file</string>
+    <string name="profile_export_share">Share</string>
+    <string name="profile_export_json">JSON</string>
+    <string name="profile_export_zip">ZIP (Archive)</string>
+    <string name="profile_import_title">Import profile/subscription</string>
+    <string name="profile_import_json_zip">Import JSON/ZIP</string>
+    <string name="profile_import_file_hint">Select .json, .zip or configuration file</string>
+    <string name="profile_name_label">Profile name</string>
+    <string name="profile_delete_confirm">Delete profile %1$s?</string>
+    <string name="profile_delete_desc">All settings for this profile will be deleted.</string>
+    <string name="profile_default_name">Profile</string>
+    <string name="profile_select">Select</string>
+    <string name="profile_selected_count">Selected: %1$d</string>
+    <string name="profile_delete_selected_confirm">Delete %1$d selected profiles?</string>
+    <string name="subscription_delete_confirm">Delete subscription %1$s?</string>
+    <string name="subscription_delete_desc">All profiles associated with this subscription will be removed.</string>
+    <string name="profile_none_selected">No profiles</string>
+    <string name="profiles_empty">No profiles yet</string>
+
+    <string name="subscription_settings">Subscription settings</string>
+    <string name="subscription_actions">Subscription actions</string>
+    <string name="subscription_pin">Pin to top</string>
+    <string name="subscription_unpin">Unpin</string>
+    <string name="subscription_sort_by_ping">Sort by ping</string>
+    <string name="subscription_collapse">Collapse</string>
+    <string name="subscription_expand">Expand</string>
+    <string name="subscription_pinned">Pinned</string>
+    <string name="subscriptions_collapse_all">Collapse all subscriptions</string>
+    <string name="subscriptions_expand_all">Expand all subscriptions</string>
+    <string name="subscription_updated_at">Updated %1$s</string>
+    <string name="subscription_traffic_of">%1$s / %2$s</string>
+    <string name="subscription_traffic_used">Used %1$s</string>
+    <string name="subscription_traffic_a11y">Used %1$s of %2$s</string>
+    <string name="subscription_expires">until %1$s</string>
+    <string name="subscription_expired">expired %1$s</string>
+    <string name="subscription_traffic_refill">Traffic resets %1$s</string>
+    <string name="subscription_announce_more">More</string>
+    <string name="subscription_announce_less">Less</string>
+    <string name="subscription_support">Support</string>
+    <string name="subscription_web_page">Provider website</string>
+    <string name="subscription_user_agent">User-Agent</string>
+    <string name="subscription_ua_desc">Panels choose what to serve by the client\'s User-Agent</string>
+    <string name="subscription_ua_add_desc">Panels choose what to serve by the client\'s User-Agent. Not sure - leave it on Auto, it can be changed in the subscription settings later</string>
+    <string name="subscription_ua_auto">Auto</string>
+    <string name="subscription_ua_auto_desc">WireTurn; if the panel answers with a web page, the kernels\' clients in turn</string>
+    <string name="subscription_ua_wireturn">WireTurn</string>
+    <string name="subscription_ua_wireturn_desc">WireTurn only, nothing tried after it</string>
+    <string name="subscription_ua_custom">Custom</string>
+    <string name="subscription_ua_custom_desc">Type it in</string>
+    <string name="subscription_ua_custom_title">Custom User-Agent</string>
+    <string name="subscription_test_ping">Check availability</string>
+    <string name="subscription_test_ping_stop">Stop the check</string>
+    <string name="subscription_testing_ping">Checking availability…</string>
+    <string name="subscription_info">Subscription info</string>
+    <string name="auto_update">Auto-update</string>
+    <string name="auto_update_only_if_selected">Only if selected</string>
+    <string name="auto_update_only_if_selected_desc">Update only if a profile from this subscription is currently active</string>
+    <string name="update_interval_min">Update interval (min)</string>
+    <string name="update_interval_min_error">Minimum interval is 20 minutes</string>
+    <string name="update_require_tunnel">Update only via tunnel</string>
+    <string name="update_require_tunnel_desc">Auto-update will not work if the tunnel is disconnected</string>
+    <string name="update_manual_no_tunnel_title">Tunnel disconnected</string>
+    <string name="update_manual_no_tunnel_desc">The \"Update only via tunnel\" setting is enabled for this subscription, but the tunnel is currently inactive. The update will proceed via direct connection. Continue?</string>
+    <string name="exit_without_saving_title">Exit without saving?</string>
+    <string name="exit_without_saving_desc">All unsaved changes will be lost.</string>
+    <string name="btn_exit">Exit</string>
+
+    <string name="profile_import_group">Kernel configuration import</string>
+    <string name="profile_manual_setup">Manual setup</string>
+    <string name="profile_import_qr">Scan QR Code</string>
+    <string name="profile_import_qr_hint">Scan profile, subscription or kernel code</string>
+    <string name="profile_import_link">Paste Link</string>
+    <string name="profile_import_link_hint">Supports links, JSON or kernel config text</string>
+    <string name="profile_import_name_title">Profile name</string>
+    <string name="guide_wt_panel">WT Panel — server creation &amp; management</string>
+    <string name="guide_turnable">Server setup guide: Turnable</string>
+    <string name="guide_olcrtc">Server setup guide: olcRTC</string>
+    <string name="vpn_settings_title">VPN Settings</string>
+    <string name="vpn_settings_desc">MTU, IPv6, ICMP and app routing</string>
+    <string name="vpn_settings_mtu_label">MTU</string>
+    <string name="vpn_settings_mtu_desc">Tunnel packet size, %1$d–%2$d. Lower it if some sites hang or load slowly</string>
+    <string name="vpn_settings_ipv6_label">IPv6</string>
+    <string name="vpn_settings_ipv6_desc">Route IPv6 through the tunnel. When off, IPv6 traffic bypasses the VPN</string>
+    <string name="vpn_settings_bypass_lan_label">Bypass local network</string>
+    <string name="vpn_settings_bypass_lan_desc">Local addresses go around the VPN</string>
+    <string name="vpn_settings_icmp_label">ICMP replies</string>
+    <string name="vpn_settings_icmp_desc">Answer ping locally so apps that check connectivity with ICMP keep working</string>
+    <string name="vpn_settings_apps_desc">Choose which apps go through the VPN</string>
+</resources>

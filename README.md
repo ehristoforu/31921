@@ -7,7 +7,8 @@ with Material 3 black-and-white UI, profile storage and a VPS deploy seam.
 
 A host application with:
 
-- a catalog of all 12 local cores (`TransportCatalog.kt`);
+- a catalog of all 12 vendored cores (`TransportCatalog.kt`);
+- full source trees in `vendor/` copied from `examples/`;
 - a runtime adapter registry (`TransportAdapter.kt`);
 - inert connection profiles (`Profile.kt`);
 - an SSH deploy seam (`SshDeploy.kt`);
@@ -16,9 +17,9 @@ A host application with:
 
 ## What is not done
 
-The network cores are **not compiled into this app**. They are separate
-applications in `examples/` written in Rust, Go, Kotlin and Swift, and most of
-them ship no reusable library artifact locally. Every adapter therefore
+The network cores are **not compiled into this app**. Their full sources are
+vendored in `vendor/`, but they are separate applications written in Rust, Go,
+Kotlin and Swift, and most ship no reusable library artifact. Every adapter therefore
 reports `available = false` and `connect()` fails explicitly instead of
 pretending a tunnel is up. Linking a core means adding a `TransportAdapter`
 implementation backed by that core's native library; this is the integration
@@ -43,7 +44,9 @@ app/src/main/java/com/netless/app/
   ui/screens/MainScreen.kt        catalog, profiles, deploy
 app/src/test/...                   unit tests (no Android device needed)
 .github/workflows/android.yml      tests + debug APK build
-examples/                          untouched upstream sources
+vendor/                            full upstream sources (no .git/binaries)
+examples/                          original local copies
+NOTICE.md                          vendored source licences
 ```
 
 ## CI
