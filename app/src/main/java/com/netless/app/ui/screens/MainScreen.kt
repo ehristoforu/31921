@@ -76,16 +76,18 @@ fun MainScreen(modifier: Modifier = Modifier) {
                     transport = transport,
                     onSelect = { selected = it },
                     onConnect = {
-                        val adapter = TransportAdapterRegistry.get(transport.id)
-                        val result = adapter?.connect(
-                            Profile(
-                                id = transport.id,
-                                name = transport.name,
-                                transportId = transport.id,
-                                config = "",
-                            ),
-                        )
-                        deployStatus = result?.exceptionOrNull()?.message ?: "connected"
+                        scope.launch {
+                            val adapter = TransportAdapterRegistry.get(transport.id)
+                            val result = adapter?.connect(
+                                Profile(
+                                    id = transport.id,
+                                    name = transport.name,
+                                    transportId = transport.id,
+                                    config = "",
+                                ),
+                            )
+                            deployStatus = result?.exceptionOrNull()?.message ?: "connected"
+                        }
                     },
                     onAddProfile = {
                         ProfileStore.add(
